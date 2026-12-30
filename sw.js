@@ -24,6 +24,10 @@ const ASSETS = [
   './js/views/saham.js',
   './js/views/emas.js',
   './js/views/setelan.js',
+  './icons/favicon.ico',
+  './icons/apple-touch-icon.png',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
 ];
 
 self.addEventListener('install', (event) => {
